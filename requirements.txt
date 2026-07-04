@@ -1,0 +1,2 @@
+# No external dependencies required.
+# tkinter is included with standard Python distributions.
